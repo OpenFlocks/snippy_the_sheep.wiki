@@ -4,19 +4,22 @@ Welcome to the munchie-lamb wiki!
 ## [https://plus.google.com/u/0/communities/118002614481412920719 OpenFlocks on Google+ Communities]
 # Hardware
 ## Platform
-### Base + Fleece
-### Tracks + Motors
-### Shears
+### [https://plus.google.com/116029261109759366331/posts/BJTCakHwN9A Base] + Fleece
+### [https://plus.google.com/116029261109759366331/posts/cVhdK53aWMW Tracks] + Motors
+### [https://plus.google.com/116029261109759366331/posts/NPHqmM3FUvK Shears]
 ## Electronics
 ### Batteries
-### Sensors
-### Micro-computer + Laptop
+### [https://plus.google.com/116029261109759366331/posts/8TLDPgNvDEc Sensors]
+### [http://beagleboard.org/black Micro-computer] + [http://www.tweaking4all.com/os-tips-and-tricks/uefi-dual-boot-windows81-ubuntu/ Laptop]
 ## Tools
-### Drill + Saw + Hammer
+### Drill + Saw + Hammer + Bench Vice
 ### Spanners + Screw-drivers
 ### Soldering-iron + Glue-gun
+## Parts List
 # Software
-## Ubuntu
+## Ubuntu 14.04
+### [http://www.armhf.com/boards/beaglebone-black/bbb-sd-install/ Ubuntu 14.04 ARM for Beaglebone]
+### [http://releases.ubuntu.com/14.04/ Desktop image for Laptop]
 ## Robot Operating System (ROS)
 ### Laptop Setup:
 #### [https://github.com/OpenFlocks/munchie-lamb/wiki/ROS-Laptop-Quick-Setup ROS Laptop Quick Setup]
