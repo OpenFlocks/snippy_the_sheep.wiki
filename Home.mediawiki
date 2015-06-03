@@ -19,7 +19,7 @@ Welcome to the munchie-lamb wiki!
 ## Ubuntu
 ## Robot Operating System (ROS)
 ### Laptop Setup:
-#### <new wiki page>
+#### [https://github.com/OpenFlocks/munchie-lamb/wiki/ROS-Laptop-Quick-Setup ROS Laptop Quick Setup]
 ### BBB (Beaglebone Black) Setup:
 #### LAPTOP: insert micro SD CARD/USB adaptor, [http://www.armhf.com/boards/beaglebone-black/bbb-sd-install create Ubuntu 14.04 ARM bootable SD CARD]
 #### BBB: insert SD CARD (no USB adaptor) into [http://www.armhf.com/boards/beaglebone-black/bbb-sd-install BBB and power up] 
