@@ -1,23 +1,23 @@
 These are the core commands to setup ROS on Ubuntu. See ROS Tutorials for full details.
 
-<code>cd ~/</code>
-<code>sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'</code>
-<code>sudo apt-get update</code>
-<code>wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -</code>
-<code>sudo apt-get update</code>
-<code>sudo apt-get install ros-indigo-desktop-full</code>
-<code>echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc</code>
-<code>source ~/.bashrc</code>
-<code>sudo apt-get install python-rosinstall</code>
-<code>sudo rosdep init</code>
-<code>rosdep update</code>
-<code>sudo apt-get install chrony</code>
-<code>sudo apt-get install ros-indigo-rqt-reconfigure</code>
-<code>mkdir -p ~/catkin_ws/src</code>
-<code>cd ~/catkin_ws/src/</code>
-<code>catkin_init_workspace</code>
-<code>cd ../</code>
-<code>catkin_make</code>
-<code>source ~/catkin_ws/devel/setup.bash</code>
-<code>rospack profile</code>
-<code>echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc</code>
+<code>cd ~/</code><br>
+<code>sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'</code><br>
+<code>sudo apt-get update</code><br>
+<code>wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -</code><br>
+<code>sudo apt-get update</code><br>
+<code>sudo apt-get install ros-indigo-desktop-full</code><br>
+<code>echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc</code><br>
+<code>source ~/.bashrc</code><br>
+<code>sudo apt-get install python-rosinstall</code><br>
+<code>sudo rosdep init</code><br>
+<code>rosdep update</code><br>
+<code>sudo apt-get install chrony</code><br>
+<code>sudo apt-get install ros-indigo-rqt-reconfigure</code><br>
+<code>mkdir -p ~/catkin_ws/src</code><br>
+<code>cd ~/catkin_ws/src/</code><br>
+<code>catkin_init_workspace</code><br>
+<code>cd ../</code><br>
+<code>catkin_make</code><br>
+<code>source ~/catkin_ws/devel/setup.bash</code><br>
+<code>rospack profile</code><br>
+<code>echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc</code><br>
