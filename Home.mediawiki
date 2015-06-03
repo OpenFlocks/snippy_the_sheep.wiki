@@ -12,7 +12,8 @@ Welcome to the munchie-lamb wiki!
 ### [https://plus.google.com/116029261109759366331/posts/8TLDPgNvDEc Sensors]
 ### [http://beagleboard.org/black Micro-computer] + [http://www.tweaking4all.com/os-tips-and-tricks/uefi-dual-boot-windows81-ubuntu/ Laptop]
 ## Tools
-### Drill + Saw + Hammer + Bench Vice
+### Ruler + Pencil
+### Drill + Hack Saw + Hammer + Bench Vice
 ### Spanners + Screw-drivers
 ### Soldering-iron + Glue-gun
 ## Parts List
