@@ -1,0 +1,24 @@
+Welcome to the munchie-lamb wiki!
+
+# Community
+## OpenFlocks on Google+ Communities <link>
+# Hardware
+## Platform
+### Base + Fleece
+### Tracks + Motors
+### Shears
+## Electronics
+### Batteries
+### Sensors
+### Micro-computer + Laptop
+## Tools
+### Drill + Saw + Hammer
+### Spanners + Screw-drivers
+### Soldering-iron + Glue-gun
+# Software
+## Ubuntu
+## Robot Operating System (ROS)
+*** Using LAPTOP, BBB (Beaglebone Black) and micro SD CARD with USB adaptor:
+#### LAPTOP: insert micro SD CARD/USB adaptor, [create Ubuntu 14.04 ARM bootable SD CARD http://www.armhf.com/boards/beaglebone-black/bbb-sd-install/]
+#### BBB: insert SD CARD (no USB adaptor) into [BBB and power up http://www.armhf.com/boards/beaglebone-black/bbb-sd-install/] 
+## BBB: install ROS Indigo - http://wiki.ros.org/indigo/Installation/UbuntuARM 
