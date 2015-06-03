@@ -18,7 +18,9 @@ Welcome to the munchie-lamb wiki!
 # Software
 ## Ubuntu
 ## Robot Operating System (ROS)
-### Using LAPTOP, BBB (Beaglebone Black) and micro SD CARD with USB adaptor:
+### Laptop Setup:
+#### <new wiki page>
+### BBB (Beaglebone Black) Setup:
 #### LAPTOP: insert micro SD CARD/USB adaptor, [http://www.armhf.com/boards/beaglebone-black/bbb-sd-install create Ubuntu 14.04 ARM bootable SD CARD]
 #### BBB: insert SD CARD (no USB adaptor) into [http://www.armhf.com/boards/beaglebone-black/bbb-sd-install BBB and power up] 
 #### BBB: [http://wiki.ros.org/indigo/Installation/UbuntuARM install ROS Indigo] 
