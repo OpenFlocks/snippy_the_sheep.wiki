@@ -1,5 +1,12 @@
 Welcome to the munchie-lamb wiki!
 
+== Latest Builds ==
+# Hardware
+## <insert image here>
+# Software
+## <link to master branch>
+
+== Build + Share Your Own ==
 # Community
 ## [https://plus.google.com/u/0/communities/118002614481412920719 OpenFlocks on Google+ Communities]
 # Hardware
