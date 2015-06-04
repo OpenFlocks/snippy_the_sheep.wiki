@@ -20,7 +20,7 @@ Welcome to the munchie-lamb wiki!
 ### [http://beagleboard.org/black Micro-computer] + [http://www.tweaking4all.com/os-tips-and-tricks/uefi-dual-boot-windows81-ubuntu/ Laptop]
 ## Tools
 ### Ruler + Pencil
-### Drill + Hack Saw + Hammer + Bench Vice
+### Drill + Hack Saw + Hammer + File + Bench Vice
 ### Spanners + Screw-drivers
 ### Soldering-iron + Glue-gun
 ## Parts List
