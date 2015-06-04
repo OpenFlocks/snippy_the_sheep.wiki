@@ -2,7 +2,7 @@ Welcome to the munchie-lamb wiki!
 
 == Latest Builds ==
 # Hardware
-## <insert image here>
+## [[https://github.com/OpenFlocks/munchie-lamb/blob/master/develop/hardware/platform.jpg|alt=Latest Platform]]
 # Software
 ## <link to master branch>
 
