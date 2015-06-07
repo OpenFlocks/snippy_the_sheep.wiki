@@ -1,4 +1,9 @@
 Welcome to the wiki!
+== Roadmap ==
+# Snippy The Sheep
+#* Single autonomous robot to trim a small lawn area.
+# Snippy And Friends
+#* 2 or more Snippy's swarming to trim a larger lawn area.
 
 == Latest Builds ==
 # Hardware
