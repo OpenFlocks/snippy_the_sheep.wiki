@@ -6,7 +6,7 @@ Welcome to the wiki!
 #* 2 or more Snippy's swarming to trim a larger lawn area.
 
 == Milestones ==
-* [[]https://github.com/OpenFlocks/snippy-the-sheep/milestones 0.1 - Move Snippy Forward]
+* [https://github.com/OpenFlocks/snippy-the-sheep/milestones 0.1 - Move Snippy Forward]
 == Latest Builds ==
 # Hardware
 ## [[https://github.com/OpenFlocks/munchie-lamb/blob/master/develop/hardware/platform.jpg|alt=Latest Platform]]
