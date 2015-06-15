@@ -24,10 +24,12 @@ Welcome to the wiki!
 ## Electronics
 ### Batteries
 ### [https://plus.google.com/116029261109759366331/posts/8TLDPgNvDEc Sensors]
-### [http://beagleboard.org/black Micro-computer] + [http://www.tweaking4all.com/os-tips-and-tricks/uefi-dual-boot-windows81-ubuntu/ Laptop]
+### [http://beagleboard.org/black Micro-computer]
+### [http://www.dfrobot.com/wiki/index.php/MD1.3_2A_Dual_Motor_Controller_SKU_DRI0002 Dual Motor Controller]
+### [http://www.tweaking4all.com/os-tips-and-tricks/uefi-dual-boot-windows81-ubuntu/ Laptop]
 ## Tools
 ### Ruler + Pencil
-### Drill + Hack Saw + Hammer + File + Bench Vice
+### Drill + Hack Saw + Jig Saw + Hammer + File + Bench Vice
 ### Spanners + Screw-drivers
 ### Soldering-iron + Glue-gun
 ## Parts List
