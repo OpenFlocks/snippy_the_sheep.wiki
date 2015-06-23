@@ -34,6 +34,8 @@ Welcome to the wiki!
 ### Soldering-iron + Glue-gun
 ## Parts List
 # Software
+## [https://github.com/OpenFlocks/snippy-the-sheep TODO: Source]
+## [https://developer.ubuntu.com/en/snappy/ TODO: Distribution - Snappy App Packaging]
 ## Ubuntu 14.04
 ### [http://www.armhf.com/boards/beaglebone-black/bbb-sd-install/ Ubuntu 14.04 ARM for Beaglebone]
 ### [http://releases.ubuntu.com/14.04/ Desktop image for Laptop]
