@@ -65,6 +65,6 @@ $ wstool update snippy_the_sheep
 BBB: Build all packages in the workspace;
 ```
 $ cd ~/catkin_ws
-$ ~/catkin_make
+$ catkin_make
 $ source devel/setup.bash
 ```
