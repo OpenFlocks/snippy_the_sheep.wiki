@@ -47,7 +47,8 @@ Welcome to the wiki!
 #### BBB: insert SD CARD (no USB adaptor) into [http://www.armhf.com/boards/beaglebone-black/bbb-sd-install BBB and power up] 
 #### BBB: [http://wiki.ros.org/indigo/Installation/UbuntuARM install ROS Indigo]
 
-Note: until the Snappy App is available on the Ubuntu Store, you need to 
+Note: until the Snappy App is available on the Ubuntu Store, you need to ...
+
 BBB: Create a ROS Indigo catkin workspace;
 ```
 $ source /opt/ros/indigo/setup.bash
