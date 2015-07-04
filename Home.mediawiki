@@ -53,7 +53,7 @@ BBB: Create a ROS Indigo catkin workspace;
 $ source /opt/ros/indigo/setup.bash
 $ mkdir -p ~/catkin_ws/src
 $ cd ~/catkin_ws/src
-$ catkin init workspace
+$ catkin_init_workspace
 ```
 BBB: Checkout/update snippy_the_sheep package;
 ```
