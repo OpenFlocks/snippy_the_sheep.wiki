@@ -60,7 +60,7 @@ BBB: Checkout/update snippy_the_sheep package;
 $ cd ~/catkin ws/src
 $ wstool init
 $ wstool set snippy_the_sheep --git git://github.com/OpenFlocks/snippy_the_sheep.git
-$ wstool update
+$ wstool update snippy_the_sheep
 ```
 BBB: Build all packages in the workspace;
 ```
