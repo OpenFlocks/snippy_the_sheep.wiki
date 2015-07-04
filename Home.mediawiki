@@ -45,4 +45,25 @@ Welcome to the wiki!
 ### BBB (Beaglebone Black) Setup:
 #### LAPTOP: insert micro SD CARD/USB adaptor, [http://www.armhf.com/boards/beaglebone-black/bbb-sd-install create Ubuntu 14.04 ARM bootable SD CARD]
 #### BBB: insert SD CARD (no USB adaptor) into [http://www.armhf.com/boards/beaglebone-black/bbb-sd-install BBB and power up] 
-#### BBB: [http://wiki.ros.org/indigo/Installation/UbuntuARM install ROS Indigo] 
+#### BBB: [http://wiki.ros.org/indigo/Installation/UbuntuARM install ROS Indigo]
+#### Note: until the Snappy App is available on the Ubuntu Store, you need to 
+##### BBB: Create a ROS Indigo catkin workspace;
+```
+$ source /opt/ros/hydro/setup.bash
+$ mkdir -p ~/catkin ws/src
+$ cd ~/catkin ws/src
+$ catkin init workspace
+```
+##### BBB: Checkout/update snippy_the_sheep package;
+```
+$ cd ~/catkin ws/src
+$ wstool init
+$ wstool set snippy_the_sheep --git git://github.com/OpenFlocks/snippy_the_sheep.git
+$ wstool update
+```
+##### BBB: Build all packages in the workspace;
+```
+$ cd ~/catkin ws
+$ ~/catkin make
+$ source devel/setup.bash
+```
