@@ -1,6 +1,5 @@
-These are the core commands to setup ROS on Ubuntu 14.04. See [http://wiki.ros.org/ROS/Tutorials ROS Tutorials] for full details.
-
 == Laptop + Beaglebone Black ==
+These are the core commands to setup ROS on Ubuntu 14.04. See [http://wiki.ros.org/ROS/Tutorials ROS Tutorials] for full details.
 
 ```
 cd ~/
@@ -50,3 +49,6 @@ cat $SLOTS
 cat $PINS
 </pre>
 
+== References ==
+* http://beagleboard.org/getting-started
+* http://elinux.org/Beagleboard:BeagleBoneBlack
