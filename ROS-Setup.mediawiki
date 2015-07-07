@@ -50,5 +50,5 @@ cat $PINS
 </pre>
 
 == References ==
-* http://beagleboard.org/getting-started
-* http://elinux.org/Beagleboard:BeagleBoneBlack
+* [http://beagleboard.org/getting-started]
+* [http://elinux.org/Beagleboard:BeagleBoneBlack]
