@@ -1,3 +1,6 @@
+== Installing ROS on RPi ==
+This [http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi tutorial] was tested on my RPi B Board Rev 2.
+
 == Laptop + Beaglebone Black ==
 These are the core commands to setup ROS on Ubuntu 14.04. See [http://wiki.ros.org/ROS/Tutorials ROS Tutorials] for full details.
 
