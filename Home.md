@@ -39,4 +39,4 @@
 	1. [ROS on RaspberryPi Wheezy](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi)
 	1. [Ubuntu Desktop for Laptop](http://releases.ubuntu.com/14.04/)
 	1. TO DO: Push code to this repository.
-	1. TO DO: Package code; docker?, [Snappy apps?]
+	1. TO DO: Package code; docker?, Snappy apps?
