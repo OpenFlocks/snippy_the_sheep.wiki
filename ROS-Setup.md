@@ -1,8 +1,8 @@
-== Installing ROS on RPi ==
-This [http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi tutorial] was tested on my RPi B Board Rev 2.
+# Installing ROS on RPi
+* This [tutorial](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi) was tested on my RPi B Board Rev 2.
 
-== Laptop + Beaglebone Black ==
-These are the core commands to setup ROS on Ubuntu 14.04. See [http://wiki.ros.org/ROS/Tutorials ROS Tutorials] for full details.
+# Laptop + Beaglebone Black
+* These are the core commands to setup ROS on Ubuntu 14.04. See [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials) for full details.
 
 ```
 cd ~/
@@ -28,30 +28,30 @@ rospack profile
 echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-== Beaglebone Black ==
+# Beaglebone Black
 
-=== Loading Device Tree Overlay ===
+## Loading Device Tree Overlay
 
 * For Ubuntu 14.04 you need to install linux-image-3.8.13-bone68 to use bone_capemgr. Use following commands to install linux-image-3.8.13-bone68
-<pre>
+```
 sudo apt-get update
 sudo apt-get install linux-image-3.8.13-bone68
 sudo reboot
-</pre>
+```
 
 * Add following lines at the end of the .profile file.
-<pre>
+```
 export SLOTS=/sys/devices/bone_capemgr.9/slots
 export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
-</pre>
+```
 
 * Check environment variables $SLOT and $PIN
-<pre>
+```
 source ~/.profile
 cat $SLOTS
 cat $PINS
-</pre>
+```
 
-== References ==
-* [http://beagleboard.org/getting-started]
-* [http://elinux.org/Beagleboard:BeagleBoneBlack]
+## References
+* [Beagleboard Getting Started](http://beagleboard.org/getting-started)
+* [Beaglebone Black](http://elinux.org/Beagleboard:BeagleBoneBlack)
