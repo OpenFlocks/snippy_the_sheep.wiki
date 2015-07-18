@@ -12,6 +12,7 @@
 # Latest Builds
 ## Hardware
 * [Latest platform image](https://github.com/OpenFlocks/munchie-lamb/blob/master/develop/hardware/platform.jpg)
+
 ## Software
 * TO DO: Add link to master branch
 * See below.
@@ -35,6 +36,7 @@
 		1. Spanners + Screw-drivers
 		1. Soldering-iron + Glue-gun
 	1. Parts List
+		1. TO DO
 1. Software
 	1. [Ubuntu Desktop for Laptop](http://releases.ubuntu.com/14.04/)
 	1. [ROS on RaspberryPi Wheezy](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi)
