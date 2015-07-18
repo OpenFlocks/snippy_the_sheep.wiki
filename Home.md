@@ -36,10 +36,10 @@
 		1. Soldering-iron + Glue-gun
 	1. Parts List
 1. Software
+	1. [Ubuntu Desktop for Laptop](http://releases.ubuntu.com/14.04/)
 	1. [ROS on RaspberryPi Wheezy](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi)
 	1. Tests
 		1. [RPi.GPIO](https://github.com/OpenFlocks/snippy_the_sheep/wiki/RPi.GPIO---RPi-Board-Setup-Test)
 		1. ...
-	1. [Ubuntu Desktop for Laptop](http://releases.ubuntu.com/14.04/)
 	1. TO DO: Push code to this repository.
 	1. TO DO: Package code; docker?, Snappy apps?
