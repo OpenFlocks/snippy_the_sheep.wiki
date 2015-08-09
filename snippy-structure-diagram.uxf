@@ -256,7 +256,7 @@ layer=-1</panel_attributes>
       <h>60</h>
     </coordinates>
     <panel_attributes>symbol=artifact
-config.ini
+config*.ini
 bg=orange</panel_attributes>
     <additional_attributes/>
   </element>

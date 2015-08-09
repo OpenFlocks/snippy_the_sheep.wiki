@@ -1,4 +1,4 @@
-# Raspberry Pi B
+# Circuit Simulations
 1. Python RPi.GPIO output to toggle LED on breadboard
 	1. Browse to [circuit simulator site](http://www.falstad.com/circuit/circuitjs.html)
 	1. File -> Import code below.
